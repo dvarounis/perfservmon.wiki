@@ -1,4 +1,5 @@
-## This is a guide for quickly testing the perfservlet and the perfservmon plugin
+This is a guide for quickly testing the perfservlet and the perfservmon plugin.
+For more information on how to set it in Nagios check README.md
 
 First run the following check to collect the perfservlet data from WAS Cell WAS_Cell_name:
 `Nagios_Path/libexec/perfservmon.py -C WAS_Cell_name retrieve -N Perfservlet_Host -P Perfservlet_Port`
