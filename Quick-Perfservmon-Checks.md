@@ -4,9 +4,9 @@ For more information on how to set it in Nagios check README.md
 First run the following check to collect the perfservlet data from WAS Cell WAS_Cell_name:
 `Nagios_Path/libexec/perfservmon.py -C WAS_Cell_name retrieve -N Perfservlet_Host -P Perfservlet_Port`
 
-Optionally in case you use https and/or basic auth credentials to connect to Perfservlet Application run the following check:
+Optionally in case you use **https**(optionally with `--ignorecert` to ignore the server certificate) and/or **basic auth credentials** to connect to Perfservlet Application run the following check:
 
-`Nagios_Path/libexec/perfservmon.py -C WAS_Cell_name retrieve -N Perfservlet_Host -P Perfservlet_Port -H https -u userid -p passwd`
+`Nagios_Path/libexec/perfservmon.py -C WAS_Cell_name retrieve -N Perfservlet_Host -P Perfservlet_Port -H https -u userid -p passwd [--ignorecert]`
 
 You may want to perform the check above with a custom interval(e.g. 3 minutes) to collect fresh data from Cell.
 
