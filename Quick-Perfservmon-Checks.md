@@ -20,5 +20,5 @@ Then add Monitoring Checks like the following:
 
 - Check the JVM Heap usage of Server ServerName, get critical alert when over 90%, warning when over 70%.`Nagios_Path/libexec/perfservmon.py -C WAS_Cell_name show -n NodeName -s ServerName -M Heap -c 90 -w 70`
 
-- Check the usage of the Connection Pools available for Server ServerName, get critical alert when over 90%, warning when over 70%.
-`Nagios_Path/libexec/perfservmon.py -C WAS_Cell_name show -n NodeName -s ServerName -M DBConnectionPool -c 90 -w 70`
+- Check the usage of all the Connection Pools available for Server ServerName, get critical alert when over 90%, warning when over 70%.
+`Nagios_Path/libexec/perfservmon.py -C WAS_Cell_name show -n NodeName -s ServerName -M DBConnectionPoolPercentUsed -c 90 -w 70`
